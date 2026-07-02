@@ -1,5 +1,3 @@
-Here’s the fixed and polished `README.md`:
-
 ```markdown
 # 🎧 Spotify Ads DNS Blocklist
 
