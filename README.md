@@ -19,7 +19,19 @@ Spotify uses specific domains to serve ads and track user activity. By blocking 
 
 ## 📦 How to Use
 
-### 🔹 Pi-hole Setup
+### 🔗 Subscribe via URL (recommended)
+
+Point your DNS blocker at the auto-updated list (refreshes weekly via GitHub Actions):
+
+```
+https://raw.githubusercontent.com/MarshMeadow/Block-Spotify-ADS-DNS-List/main/blocklist.txt
+```
+
+- **Pi-hole:** Group Management → Adlists → paste the URL → `pihole -g`
+- **AdGuard Home:** Filters → DNS blocklists → Add blocklist → paste the URL
+- **NextDNS:** Denylist or a linked blocklist → paste the URL
+
+### 🔹 Pi-hole Setup (manual)
 
 1. Open your Pi-hole Admin interface.
 2. Go to **Group Management > Adlists**.
@@ -51,8 +63,9 @@ Spotify uses specific domains to serve ads and track user activity. By blocking 
 
 ## 📜 Blocklist
 
-Below is the list of domains to block. Copy and add them to your DNS blocker.
+Below is the curated list of domains to block. The full auto-updated list (curated + upstream sources) lives in [`blocklist.txt`](blocklist.txt).
 
+<!-- BLOCKLIST:START -->
 ```
 audio-ads.spotify.com
 adclick.g.doubleclick.net
@@ -88,6 +101,7 @@ ib.adnxs.com
 adservice.google.com
 adservice.google.co
 ```
+<!-- BLOCKLIST:END -->
 
 ---
 
