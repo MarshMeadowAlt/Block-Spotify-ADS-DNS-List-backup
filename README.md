@@ -2,6 +2,10 @@
 
 ---
 
+> **Backup/clone of [MarshMeadow/Block-Spotify-ADS-DNS-List](https://github.com/MarshMeadow/Block-Spotify-ADS-DNS-List)** — mirrored copy for archival; development happens on the original repo.
+
+---
+
 ```markdown
 # 🎧 Spotify Ads DNS Blocklist
 
